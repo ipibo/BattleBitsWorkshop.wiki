@@ -1,8 +1,27 @@
-### Welcome to the BattleBitsWorkshop wiki!
+### BattleBitsWorkshop wiki!
 
 
+## Build Manual Battle Bits.
 
-volgorde: 
+Your kit should contain the following items: 
+
+* 1 Battle Bit PCB 
+* 2 Yellow motors 
+* 1 White wire
+* 2 Wheels + 2 Rubber outer wheels
+* 1 9v battery connector
+* 2 Sockets
+* 13 Headers
+* 8 LED 
+* 8 LDR ( light-dependent resistor) 
+* 1 On/Off switch
+
+* 9 Small hex nuts 
+* 4 Long bolts
+* 1 Medium bolt
+* 4 Small bolts
+
+
 
 * dip-14 socket ( 2 ) 
     * eerst 2 punten per socket vast zetten
@@ -12,7 +31,7 @@ volgorde:
     * 1 punt per header vastzetten.
     * controleren of alles goed zit en zonodig corrigeren.
     * afsolderen.
-* schakelaar
+* schakelaar ( 1 ) 
     * 1 punt vast zetten
     * controleren
     * afsolderen

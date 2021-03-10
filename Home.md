@@ -4,24 +4,43 @@
 
 Your kit should contain the following items: 
 
+1 Battle Bit PCB 
+
+[ 2 Yellow Motors](https://media.digikey.com/pdf/Data%20Sheets/Seeed%20Technology/114090050_Web.pdf)
+
+1 White wire
+
+1 9v battery connector
+
+2 Sockets
+13 Headers
+1 On/Off switch
+
+8 LED 
+8 LDR ( light-dependent resistor) 
+
+9 Small hex nuts 
+4 Long bolts
+1 Medium bolt
+4 Small bolts
+
+2 Wheels + 2 Rubber outer wheels
+1 Wheel base 
+
+![1](http://iboibelings.nl/BattleBitsWorkshop/1.jpg)
 
 
-* 1 Battle Bit PCB 
-* [ 2 Yellow Motors](https://media.digikey.com/pdf/Data%20Sheets/Seeed%20Technology/114090050_Web.pdf)
-* 1 White wire
-* 2 Wheels + 2 Rubber outer wheels
-* 1 Wheel base 
-* 1 9v battery connector
-* 2 Sockets
-* 13 Headers
-* 8 LED 
-* 8 LDR ( light-dependent resistor) 
-* 1 On/Off switch
+Tools Needed:
 
-* 9 Small hex nuts 
-* 4 Long bolts
-* 1 Medium bolt
-* 4 Small bolts
+Solder Iron
+Tin
+Set of screwdrivers
+couple of plier
+stanley knife
+
+![2](http://iboibelings.nl/BattleBitsWorkshop/2.jpg)
+
+
 
 ***
 
@@ -29,40 +48,87 @@ Your kit should contain the following items:
 
 10 step build proces: 
 
-
-
 ***
 
-
 * dip-14 socket ( 2 ) 
-    * eerst 2 punten per socket vast zetten
-    * controleren of alles goed zit
-    * afsolderen
+Place the sockets as follow on the PCB. ** Make sure the notch of the socket is on top **
+![3](http://iboibelings.nl/BattleBitsWorkshop/3.jpg)
+
+solder two pins per socket
+![4](http://iboibelings.nl/BattleBitsWorkshop/4.jpg)
+
+* controleren of alles goed zit
+check if everything is lined out correctly on the other side of the PCB, so not like this:
+
+![5](http://iboibelings.nl/BattleBitsWorkshop/5.jpg)
+
+solder all other pins:
+![6](http://iboibelings.nl/BattleBitsWorkshop/6.jpg)
+
+
 * headers ( 13 ) 
-    * 1 punt per header vastzetten.
-    * controleren of alles goed zit en zonodig corrigeren.
-    * afsolderen.
-* schakelaar ( 1 ) 
-    * 1 punt vast zetten
-    * controleren
-    * afsolderen
+place all 13 headers:
+![8](http://iboibelings.nl/BattleBitsWorkshop/8.jpg)
+
+turn around with help of something:
+![9](http://iboibelings.nl/BattleBitsWorkshop/9.mp4)
+
+solder one pin per header:
+
+![10](http://iboibelings.nl/BattleBitsWorkshop/10.jpg)
+
+Check if everything is straight
+
+Like: 
+![11](http://iboibelings.nl/BattleBitsWorkshop/11.jpg)
+And not like:
+![12](http://iboibelings.nl/BattleBitsWorkshop/12.jpg)
+
+Solder all connections
+![13](http://iboibelings.nl/BattleBitsWorkshop/13.jpg)
+
+* Schakelaar (1)
+Place on/off switch: 
+![14](http://iboibelings.nl/BattleBitsWorkshop/14.jpg)
+solder one point
+check if connect correctly
+solder all points 
+
 * LED
-    * buigen, 4 de ene kant 4 de andere kant op.
-    * plaatsen, als je naar de header kijkt, met de korte pootjes naar buiten.
-    * op ver hoging leggen 
-    * 1 pin solderen
-    * checken
-    * flip around and solder all
-    * knippen
+A LED has one long and one short leg 
+
+![15](http://iboibelings.nl/BattleBitsWorkshop/15.jpg)
+
+bend the legs of the LED, 4 with the short leg on the right side and 4 with the short leg on the left side
+![17](http://iboibelings.nl/BattleBitsWorkshop/17.jpg)
+
+Place the LED on the PCB as shown on the picture. When looking towards the header, the short legs should be on the outside.
+![18](http://iboibelings.nl/BattleBitsWorkshop/18.jpg)
+
+solder 1 pin
+![19](http://iboibelings.nl/BattleBitsWorkshop/19.jpg)
+check if everything is soldered correctly 
+and solder all pins 
+cut the legs of the soldered LED
+![20](http://iboibelings.nl/BattleBitsWorkshop/20.jpg)
+
 * LDR 
-    * er insteken
-    * pinnetjes buigen zodat ze er invallen
-    * 1 pootje solderen
-    * checken of alles goed zit.
-    * fixit
-    * vast solderen
-* wieltjes maken
-    * o ring om wieltje heen doen
+![21](http://iboibelings.nl/BattleBitsWorkshop/21.jpg)
+Bend the legs of the LDR, the legs of a LDR are the same length so it doesn't matter which way you bend it. 
+![23](http://iboibelings.nl/BattleBitsWorkshop/23.jpg)
+place the LDRs in de following way
+![24](http://iboibelings.nl/BattleBitsWorkshop/24.jpg)
+solder 1 LEG
+check if everything is soldered correctly 
+fix if not 
+solder everything
+
+
+Put the big O ring around the printed wheel
+
+![25](http://iboibelings.nl/BattleBitsWorkshop/25.jpg)
+![26](http://iboibelings.nl/BattleBitsWorkshop/26.jpg)
+
 * chasis
     * support eruit halen
     * moertjes er indrukken
@@ -90,17 +156,10 @@ Your kit should contain the following items:
     * buig de pinnetjes iets naar binnen.
     * plaats die chip, mnotch om hoog
 
-
-
-
 Pinout
  
 
 images:
-![1](http://iboibelings.nl/BattleBitsWorkshop/1.jpg)
-![2](http://iboibelings.nl/BattleBitsWorkshop/2.jpg)
-![3](http://iboibelings.nl/BattleBitsWorkshop/3.jpg)
-![4](http://iboibelings.nl/BattleBitsWorkshop/4.jpg)
 ![5](http://iboibelings.nl/BattleBitsWorkshop/5.jpg)
 ![6](http://iboibelings.nl/BattleBitsWorkshop/6.jpg)
 ![7](http://iboibelings.nl/BattleBitsWorkshop/7.jpg)
@@ -142,9 +201,5 @@ images:
 ![43](http://iboibelings.nl/BattleBitsWorkshop/43.jpg)
 ![44](http://iboibelings.nl/BattleBitsWorkshop/44.jpg)
 ![45](http://iboibelings.nl/BattleBitsWorkshop/45.jpg)
-
-
-
-
 
 

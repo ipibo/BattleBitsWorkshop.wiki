@@ -160,6 +160,10 @@ Pinout
  
 
 images:
+![1](http://iboibelings.nl/BattleBitsWorkshop/1.jpg)
+![2](http://iboibelings.nl/BattleBitsWorkshop/2.jpg)
+![3](http://iboibelings.nl/BattleBitsWorkshop/3.jpg)
+![4](http://iboibelings.nl/BattleBitsWorkshop/4.jpg)
 ![5](http://iboibelings.nl/BattleBitsWorkshop/5.jpg)
 ![6](http://iboibelings.nl/BattleBitsWorkshop/6.jpg)
 ![7](http://iboibelings.nl/BattleBitsWorkshop/7.jpg)

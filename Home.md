@@ -23,7 +23,6 @@
 
 ![1](http://iboibelings.nl/BattleBitsWorkshop/1.jpg)
 
-
 **Tools Needed:**
 
 1. Solder Iron
@@ -34,15 +33,18 @@
 
 ![2](http://iboibelings.nl/BattleBitsWorkshop/2.jpg)
 
+***
 
-
-###  Manual: 
+##  Manual: 
 
 This is a detailed building manual for building the BattleBit. If there are any questions feel free to ask!
 
-**Dip-14 socket** 
+### Dip-14 socket
+
 This socket will hold the logic gates of the vehicle. 
+
 Place the sockets as follow on the PCB. **Make sure the notch of the socket is on top**
+
 ![3](http://iboibelings.nl/BattleBitsWorkshop/3.jpg)
 
 Solder two pins per socket
@@ -57,11 +59,14 @@ Solder all other pins:
 ![6](http://iboibelings.nl/BattleBitsWorkshop/6.jpg)
 
 
-**13 headers**
+### 13 headers
+
 Place all 13 headers:
 ![8](http://iboibelings.nl/BattleBitsWorkshop/8.jpg?v11-03-2021-3)
 
 Turn around with help of something:
+
+`Video`
 ![9](http://iboibelings.nl/BattleBitsWorkshop/9.mp4)
 
 solder one pin per header:
@@ -78,19 +83,20 @@ And not like:
 Solder all connections
 ![13](http://iboibelings.nl/BattleBitsWorkshop/13.jpg)
 
-* Schakelaar (1)
+###  On/Off switch
 Place on/off switch: 
 ![14](http://iboibelings.nl/BattleBitsWorkshop/14.jpg)
 solder one point
 check if connect correctly
 solder all points 
 
-* LED
+## 8 LEDs
+
 A LED has one long and one short leg 
 
 ![15](http://iboibelings.nl/BattleBitsWorkshop/15.jpg)
 
-bend the legs of the LED, 4 with the short leg on the right side and 4 with the short leg on the left side
+Bend the legs of the LED, 4 with the short leg on the right side and 4 with the short leg on the left side
 ![17](http://iboibelings.nl/BattleBitsWorkshop/17.jpg)
 
 Place the LED on the PCB as shown on the picture. When looking towards the header, the short legs should be on the outside.
@@ -103,7 +109,7 @@ and solder all pins
 cut the legs of the soldered LED
 ![20](http://iboibelings.nl/BattleBitsWorkshop/20.jpg)
 
-* LDR 
+### 8 LDRs
 ![21](http://iboibelings.nl/BattleBitsWorkshop/21.jpg)
 Bend the legs of the LDR, the legs of a LDR are the same length so it doesn't matter which way you bend it. 
 ![23](http://iboibelings.nl/BattleBitsWorkshop/23.jpg)
@@ -115,32 +121,63 @@ fix if not
 solder everything
 
 
+### Wheels
+
 Put the big O ring around the printed wheel
 
 ![25](http://iboibelings.nl/BattleBitsWorkshop/25.jpg)
 ![26](http://iboibelings.nl/BattleBitsWorkshop/26.jpg)
 
-* chasis
-    * support eruit halen
-    * moertjes er indrukken
-    * motoren bevestigen
-    * wieltjes bevestigen
-    * 9 volt kabel er doorheen halen
-    * op ongeveer 5 mm afknippen
-    * kabels strippen 
-    * kabels door printplaat heen steken
-    * kabels vast solderen
-    * kabeltjes eventueel afknippen.
-    * schroefje vastdraaien
-    * Voor het schroeven wieltjes bevestigen!!!
-* laatste stap en lastigste stap (HAHA)
-    * connectie van de motoren.
-    * kabeltje in vieren knippen.
-    * kabeltjes strippen. aan beide kanten
-    * door de printplaat steken.
-    * achterste kabeltje bovenkant van de motor
-    * voorste kabeltje onderklant van de motor
-    * batterij bevestigen
+### Wheel Base
+
+Remove all the 3 print support 
+![27](http://iboibelings.nl/BattleBitsWorkshop/27.jpg)
+![28](http://iboibelings.nl/BattleBitsWorkshop/28.jpg)
+
+Place the 9 hex nuts in the corresponding holes of the wheel base:
+
+![29](http://iboibelings.nl/BattleBitsWorkshop/29.jpg)
+![30](http://iboibelings.nl/BattleBitsWorkshop/30.jpg)
+
+Place the motors
+
+![32](http://iboibelings.nl/BattleBitsWorkshop/32.jpg)
+
+Place the Wheels
+
+![33](http://iboibelings.nl/BattleBitsWorkshop/33.jpg)
+
+Push the 9v cable through the small hole **Use the same directions as shown on the picture** 
+![34](http://iboibelings.nl/BattleBitsWorkshop/34.jpg)
+![35](http://iboibelings.nl/BattleBitsWorkshop/35.jpg)
+
+Cut cable so there is ~1cm left
+![36](http://iboibelings.nl/BattleBitsWorkshop/36.jpg)
+
+Strip cables
+![38](http://iboibelings.nl/BattleBitsWorkshop/38.jpg)
+
+Push cable trough the PCB as shown:
+![39](http://iboibelings.nl/BattleBitsWorkshop/39.jpg)
+
+Sodler cables
+![40](http://iboibelings.nl/BattleBitsWorkshop/40.jpg)
+
+Take the white cable and cut in to four equal parts:
+![41](http://iboibelings.nl/BattleBitsWorkshop/41.jpg)
+![42](http://iboibelings.nl/BattleBitsWorkshop/42.jpg)
+
+Solder wires as shown: 
+![44](http://iboibelings.nl/BattleBitsWorkshop/44.jpg)
+
+Solder to the motors as shown (wire closest to the edge at the bottom)
+![45](http://iboibelings.nl/BattleBitsWorkshop/45.jpg)
+
+
+Connect the battery, **make sure the switch is OFF** 
+
+
+
 
 * gates bevestigen ( schakelaar uitzetten, naar links ) 
     * kies twee gate chips

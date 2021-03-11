@@ -23,7 +23,6 @@ Your kit should contain the following items:
 
 ![1](http://iboibelings.nl/BattleBitsWorkshop/1.jpg)
 
-
 Tools Needed:
 
 Solder Iron

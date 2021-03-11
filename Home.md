@@ -4,28 +4,22 @@
 
 Your kit should contain the following items: 
 
-1 Battle Bit PCB 
-
-[ 2 Yellow Motors](https://media.digikey.com/pdf/Data%20Sheets/Seeed%20Technology/114090050_Web.pdf)
-
-1 White wire
-
-1 9v battery connector
-
-2 Sockets
-13 Headers
-1 On/Off switch
-
-8 LED 
-8 LDR ( light-dependent resistor) 
-
-9 Small hex nuts 
-4 Long bolts
-1 Medium bolt
-4 Small bolts
-
-2 Wheels + 2 Rubber outer wheels
-1 Wheel base 
+1.  13 Headers
+1. White wire
+1. [ 2 Yellow Motors](https://media.digikey.com/pdf/Data%20Sheets/Seeed%20Technology/114090050_Web.pdf)
+1. 1 Wheel base 
+1. 2 Sockets
+1. 8 LED 
+1. 1 9v battery connector
+1. 1 On/Off switch
+1. 4 Long bolts
+1. 9 Small hex nuts 
+1. 4 Small bolts
+1. 1 Medium bolt
+1. 8 LDR ( light-dependent resistor) 
+1. 2 Rubber outer wheels
+1. 2 Wheels 
+1. 1 Battle Bit PCB 
 
 ![1](http://iboibelings.nl/BattleBitsWorkshop/1.jpg)
 
@@ -37,6 +31,7 @@ Tin
 Set of screwdrivers
 couple of plier
 stanley knife
+
 
 ![2](http://iboibelings.nl/BattleBitsWorkshop/2.jpg)
 

@@ -2,13 +2,13 @@
 
 ### Contents of the package
 
-Your kit should contain the following items: 
+**Your kit should contain the following items:** 
 
 1.  13 Headers
 1. White wire
 1. [ 2 Yellow Motors](https://media.digikey.com/pdf/Data%20Sheets/Seeed%20Technology/114090050_Web.pdf)
 1. 1 Wheel base 
-1. 2 Sockets
+1. 2 Dip-14 socket
 1. 8 LED 
 1. 1 9v battery connector
 1. 1 On/Off switch
@@ -24,48 +24,44 @@ Your kit should contain the following items:
 ![1](http://iboibelings.nl/BattleBitsWorkshop/1.jpg)
 
 
-Tools Needed:
+**Tools Needed:**
 
-Solder Iron
-Tin
-Set of screwdrivers
-couple of plier
-stanley knife
-
+1. Solder Iron
+1. Tin
+1. Set of screwdrivers
+1. Couple of plier
+1. Stanley knife
 
 ![2](http://iboibelings.nl/BattleBitsWorkshop/2.jpg)
 
 
 
-***
+###  Manual: 
 
-### Build Manual: 
+This is a detailed building manual for building the BattleBit. If there are any questions feel free to ask!
 
-10 step build proces: 
-
-***
-
-* dip-14 socket ( 2 ) 
-Place the sockets as follow on the PCB. ** Make sure the notch of the socket is on top **
+**Dip-14 socket** 
+This socket will hold the logic gates of the vehicle. 
+Place the sockets as follow on the PCB. **Make sure the notch of the socket is on top**
 ![3](http://iboibelings.nl/BattleBitsWorkshop/3.jpg)
 
-solder two pins per socket
+Solder two pins per socket
 ![4](http://iboibelings.nl/BattleBitsWorkshop/4.jpg)
 
-* controleren of alles goed zit
-check if everything is lined out correctly on the other side of the PCB, so not like this:
+
+Check if everything is lined out correctly on the other side of the PCB, so not like this:
 
 ![5](http://iboibelings.nl/BattleBitsWorkshop/5.jpg)
 
-solder all other pins:
+Solder all other pins:
 ![6](http://iboibelings.nl/BattleBitsWorkshop/6.jpg)
 
 
-* headers ( 13 ) 
-place all 13 headers:
-![8](http://iboibelings.nl/BattleBitsWorkshop/8.jpg)
+**13 headers**
+Place all 13 headers:
+![8](http://iboibelings.nl/BattleBitsWorkshop/8.jpg?v11-03-2021-3)
 
-turn around with help of something:
+Turn around with help of something:
 ![9](http://iboibelings.nl/BattleBitsWorkshop/9.mp4)
 
 solder one pin per header:

@@ -21,8 +21,6 @@ Your kit should contain the following items:
 1. 2 Wheels 
 1. 1 Battle Bit PCB 
 
-![1](http://iboibelings.nl/BattleBitsWorkshop/1.jpg)
-
 Tools Needed:
 
 Solder Iron

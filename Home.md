@@ -184,8 +184,16 @@ Connect the battery, **make sure the switch is OFF**
     * buig de pinnetjes iets naar binnen.
     * plaats die chip, mnotch om hoog
 
+
+
+
+
+***
+
 Pinout
  
+***
+
 
 images:
 ![1](http://iboibelings.nl/BattleBitsWorkshop/1.jpg)

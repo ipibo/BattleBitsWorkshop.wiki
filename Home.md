@@ -178,10 +178,10 @@ Connect the battery, **make sure the switch is OFF**
 
 
 
-* gates bevestigen ( schakelaar uitzetten, naar links ) 
-    * kies twee gate chips
-    * buig de pinnetjes iets naar binnen.
-    * plaats die chip, mnotch om hoog
+* Place the logic gates ( First turn off the PCB, switch to the left ) 
+    * Choose two (different) logic gates
+    * Use a flat surface to bend the legs of the logic gates in a 90 degree angle
+    * Carefully push the logic gate into the socket. Make sure all legs are in the correct holes!
 
 
 

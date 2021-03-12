@@ -4,32 +4,32 @@
 
 **Your kit should contain the following items:** 
 
-1.  13 Headers
-1. White wire
-1. [ 2 Yellow Motors](https://media.digikey.com/pdf/Data%20Sheets/Seeed%20Technology/114090050_Web.pdf)
-1. 1 Wheel base 
-1. 2 Dip-14 socket
-1. 8 LED 
-1. 1 9v battery connector
-1. 1 On/Off switch
-1. 4 Long bolts
-1. 9 Small hex nuts 
-1. 4 Small bolts
-1. 1 Medium bolt
-1. 8 LDR ( light-dependent resistor) 
-1. 2 Rubber outer wheels
-1. 2 Wheels 
-1. 1 Battle Bit PCB 
+1. 13 x 6 pin female Headers
+1. 1 x White wire
+1. [ 2 x Yellow Gear Motors](https://media.digikey.com/pdf/Data%20Sheets/Seeed%20Technology/114090050_Web.pdf)
+1. 1 x Wheel base 
+1. 2 x Dip-14 socket
+1. 8 x 5mm warm white LED 
+1. 1 x 9v battery connector
+1. 1 x On/Off switch
+1. 4 x m3 30 mm bolts
+1. 9 x m3 hex nuts 
+1. 4 x m3 10 mm bolts
+1. 1 x m3 18 mm bolt
+1. 8 x LDR ( light-dependent resistor) 
+1. 2 x 50mm o-ring
+1. 2 x Wheels 
+1. 1 x Battle Bit PCB 
 
 ![1](http://iboibelings.nl/BattleBitsWorkshop/1.jpg)
 
 **Tools Needed:**
 
-1. Solder Iron
-1. Tin
-1. Set of screwdrivers
-1. Couple of plier
-1. Stanley knife
+1. Solder iron
+1. Soldering tin
+1. Set of small screwdrivers
+1. Couple of pliers
+1. Stanley knife/utility knife
 
 ![2](http://iboibelings.nl/BattleBitsWorkshop/2.jpg)
 
@@ -43,15 +43,15 @@ This is a detailed building manual for building the BattleBit. If there are any 
 
 This socket will hold the logic gates of the vehicle. 
 
-Place the sockets as follow on the PCB. **Make sure the notch of the socket is on top**
+Place the sockets as follow on the PCB. **Make sure the notch of the socket is facing forwards**
 
 ![3](http://iboibelings.nl/BattleBitsWorkshop/3.jpg)
 
-Solder two pins per socket
+Solder two diagonal pins of the socket (E.G. pin 1 and 8)
 ![4](http://iboibelings.nl/BattleBitsWorkshop/4.jpg)
 
 
-Check if everything is lined out correctly on the other side of the PCB, so not like this:
+Check if the socket is laying flat on the PCB, so not like this:
 
 ![5](http://iboibelings.nl/BattleBitsWorkshop/5.jpg)
 
@@ -73,64 +73,63 @@ solder one pin per header:
 
 ![10](http://iboibelings.nl/BattleBitsWorkshop/10.jpg)
 
-Check if everything is straight
+Check if all headers are perpendicular to the pcb
 
 Like: 
 ![11](http://iboibelings.nl/BattleBitsWorkshop/11.jpg)
 And not like:
 ![12](http://iboibelings.nl/BattleBitsWorkshop/12.jpg)
 
-Solder all connections
+Solder all other pins
 ![13](http://iboibelings.nl/BattleBitsWorkshop/13.jpg)
 
 ###  On/Off switch
 Place on/off switch: 
 ![14](http://iboibelings.nl/BattleBitsWorkshop/14.jpg)
-solder one point
-check if connect correctly
-solder all points 
+solder one of the 5 pins
+check if the switch is laying flat on the pcb
+solder the other 4 pins
 
 ## 8 LEDs
 
-A LED has one long and one short leg 
+LEDS have a polarity. Make sure that the anode (positive, longest pin) and the cathode (negative, shortest pin) are correct!
 
 ![15](http://iboibelings.nl/BattleBitsWorkshop/15.jpg)
 
-Bend the legs of the LED, 4 with the short leg on the right side and 4 with the short leg on the left side
+Bend the legs of the LED, 4 with the cathode on the right, and 4 with the anode on the left
 ![17](http://iboibelings.nl/BattleBitsWorkshop/17.jpg)
 
-Place the LED on the PCB as shown on the picture. When looking towards the header, the short legs should be on the outside.
+Place the LED on the PCB as shown on the picture. Make sure the polarity is correct!
 ![18](http://iboibelings.nl/BattleBitsWorkshop/18.jpg)
 
 solder 1 pin
 ![19](http://iboibelings.nl/BattleBitsWorkshop/19.jpg)
-check if everything is soldered correctly 
-and solder all pins 
-cut the legs of the soldered LED
+check if the leds are laying flat on the PCB
+and solder the rest of the pins
+trim the legs of the soldered LED
 ![20](http://iboibelings.nl/BattleBitsWorkshop/20.jpg)
 
 ### 8 LDRs
 ![21](http://iboibelings.nl/BattleBitsWorkshop/21.jpg)
-Bend the legs of the LDR, the legs of a LDR are the same length so it doesn't matter which way you bend it. 
+Bend the legs of the LDR. LDRs don't have a polarity so it doesn't matter which way you bend them.
 ![23](http://iboibelings.nl/BattleBitsWorkshop/23.jpg)
 place the LDRs in de following way
 ![24](http://iboibelings.nl/BattleBitsWorkshop/24.jpg)
-solder 1 LEG
-check if everything is soldered correctly 
-fix if not 
-solder everything
+solder 1 of the legs
+check if the LDR is laying flat on the pcb
+solder the other legs
 
 
 ### Wheels
 
-Put the big O ring around the printed wheel
+Put the 50mm o-ring around the printed wheel
 
 ![25](http://iboibelings.nl/BattleBitsWorkshop/25.jpg)
 ![26](http://iboibelings.nl/BattleBitsWorkshop/26.jpg)
 
 ### Wheel Base
 
-Remove all the 3 print support 
+Carefully remove all the 3d-print support material with the help of pliers. 
 ![27](http://iboibelings.nl/BattleBitsWorkshop/27.jpg)
 ![28](http://iboibelings.nl/BattleBitsWorkshop/28.jpg)
 
@@ -139,15 +138,15 @@ Place the 9 hex nuts in the corresponding holes of the wheel base:
 ![29](http://iboibelings.nl/BattleBitsWorkshop/29.jpg)
 ![30](http://iboibelings.nl/BattleBitsWorkshop/30.jpg)
 
-Place the motors
+Place the motors and attach them with 30mm bolts. Make sure the motor leads are facing outwards
 
 ![32](http://iboibelings.nl/BattleBitsWorkshop/32.jpg)
 
-Place the Wheels
+Push the wheels on to the motor shaft
 
 ![33](http://iboibelings.nl/BattleBitsWorkshop/33.jpg)
 
-Push the 9v cable through the small hole **Use the same directions as shown on the picture** 
+Push the 9v cable through the small hole **Make sure the red and black wire are as shown on the picture** 
 ![34](http://iboibelings.nl/BattleBitsWorkshop/34.jpg)
 ![35](http://iboibelings.nl/BattleBitsWorkshop/35.jpg)
 
@@ -157,17 +156,17 @@ Cut cable so there is ~1cm left
 Strip cables
 ![38](http://iboibelings.nl/BattleBitsWorkshop/38.jpg)
 
-Push cable trough the PCB as shown:
+Push the cable trough the PCB as shown:
 ![39](http://iboibelings.nl/BattleBitsWorkshop/39.jpg)
 
-Sodler cables
+Solder the two cables
 ![40](http://iboibelings.nl/BattleBitsWorkshop/40.jpg)
 
-Take the white cable and cut in to four equal parts:
+Take the white cable and cut in to four equal pieces: 
 ![41](http://iboibelings.nl/BattleBitsWorkshop/41.jpg)
 ![42](http://iboibelings.nl/BattleBitsWorkshop/42.jpg)
 
-Solder wires as shown: 
+Use pliers to strip 2 mm of the wires and solder the as shown:
 ![44](http://iboibelings.nl/BattleBitsWorkshop/44.jpg)
 
 Solder to the motors as shown (wire closest to the edge at the bottom)

@@ -47,7 +47,7 @@ Place the sockets as follow on the PCB. **Make sure the notch of the socket is f
 
 ![3](http://iboibelings.nl/BattleBitsWorkshop/3.jpg)
 
-Solder two diagonal pins of the socket (E.G. pin 1 and 8)
+Solder two diagonal pins of the sockets (E.G. pin 1 and 8)
 ![4](http://iboibelings.nl/BattleBitsWorkshop/4.jpg)
 
 

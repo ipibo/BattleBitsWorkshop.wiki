@@ -185,5 +185,4 @@ Use a flat surface to bend the legs of the logic gates in a 90 degree angle
 Carefully push the logic gate into the socket. Make sure all legs are in the correct holes!
 ![49](http://iboibelings.nl/BattleBitsWorkshop/49.jpg?v13-03-2021)
 
-
-
+# 🥳

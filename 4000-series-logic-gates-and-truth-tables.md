@@ -15,5 +15,4 @@ CD4081BE - AND
 
 
 ### CD4070BE
-
- [https://www.ti.com/general/docs/suppproductinfo.tsp?distId=10&gotoUrl=http%3A%2F%2Fwww.ti.com%2Flit%2Fgpn%2Fcd4070b](CD4070BE Datasheet)
+[Datasheet](https://www.ti.com/lit/ds/symlink/cd4070b.pdf?HQS=dis-dk-null-digikeymode-dsf-pf-null-wwe&ts=1615659046184)

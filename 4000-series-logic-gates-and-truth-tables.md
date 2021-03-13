@@ -37,3 +37,13 @@ OR gate
 NOR gate
 
 [CD4001BE Datasheet](https://www.ti.com/general/docs/suppproductinfo.tsp?distId=10&gotoUrl=http%3A%2F%2Fwww.ti.com%2Flit%2Fgpn%2Fcd4001b)
+
+### CD4011BE
+
+NAND gate
+
+[CD4011BE Datasheet](https://www.ti.com/general/docs/suppproductinfo.tsp?distId=10&gotoUrl=http%3A%2F%2Fwww.ti.com%2Flit%2Fgpn%2Fcd4011b)
+
+### CD4081BE
+
+[CD4081BE Datasheet](https://www.ti.com/lit/ds/symlink/cd4073b.pdf?HQS=dis-dk-null-digikeymode-dsf-pf-null-wwe&ts=1615659548499)

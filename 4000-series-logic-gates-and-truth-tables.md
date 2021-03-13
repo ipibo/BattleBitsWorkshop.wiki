@@ -2,7 +2,14 @@
 
 Although it is possible to make your own logic gates using basic components such as transistors and resistors it is usually easier and cheaper to uses dedicated IC's ([integrated circuit](https://en.wikipedia.org/wiki/Integrated_circuit)). A integrated circuit is a semiconductor that is designed to perform a very specific function, for example a 555 timer IC is designed to generate a very stable oscillating signal with the help of some basic passive components like resistors and capacitors. 
 
-During this workshop we will work with logic gate ic's. The logic gates we will use all belong to the same family: [the 4000 series](https://en.wikipedia.org/wiki/4000-series_integrated_circuits). All logic gates that belong to this family work together (they operate at the same voltage, and the in and outputs can be connected together without the need of other components*) and have the same basic functionality and pin-outs. 
+During this workshop we will work with logic gate ic's. The logic gates we will use all belong to the same family: [the 4000 series](https://en.wikipedia.org/wiki/4000-series_integrated_circuits). All logic gates that belong to this family work together (they operate at the same voltage, and the in and outputs can be connected together without the need of other components*) and have the same basic functionality and pin-outs. The 4000 series logic gates can be split into 3 groups: 
+
+* 4 channel 2 input gates
+* 3 channel 3 input gates
+* 2 channel 4 input gates
+
+We will be using the 4 channel 2 input variants. Meaning that every IC holds 4 logic gates, each with 2 inputs and one output.
+
 
 CD4070BE - XOR
 

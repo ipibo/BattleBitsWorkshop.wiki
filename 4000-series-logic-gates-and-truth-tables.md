@@ -33,7 +33,8 @@ All IC's have the same pinout:
 
 
 
-You can choose between the following IC's:
+
+# **You can choose between the following IC's:**
 
 ## CD4070BE:
 

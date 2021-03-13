@@ -32,6 +32,8 @@ All IC's have the same pinout:
 * Pin 14: VDD (+6v)
 
 
+
+You can choose between the following IC's:
 CD4070BE - XOR
 
 CD4077BE - XNOR

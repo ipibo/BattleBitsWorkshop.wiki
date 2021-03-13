@@ -11,6 +11,7 @@ During this workshop we will work with logic gate ic's. The logic gates we will 
 We will be using the 4 channel 2 input variants. Meaning that every IC holds 4 logic gates, each with 2 inputs and one output.
 
 All IC's have the same pinout:
+
 ![DIP14 package]( https://lh3.googleusercontent.com/proxy/c5y3xaztG3rYb1ig9CtMS64MhHUUZB4VeVcazLYYXUfod1sMZIOrD3TbAJzONwiHG1o6nru2wGdCsjzCKRDNARrxWdN8HwPg0H97QH5Z597Fk3KSugP4e0GHUkA2MMBM8c3g11TjTZLT6H1RWIXZnsJSb0GtEq7xQY-GwWk)
 
 CD4070BE - XOR

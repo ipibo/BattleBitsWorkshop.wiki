@@ -12,7 +12,7 @@ We will be using the 4 channel 2 input variants. Meaning that every IC holds 4 l
 
 All IC's have the same pinout:
 
-![DIP14 package]( https://toshiba.semicon-storage.com/eu/semiconductor/design-development/package/detail.DIP14.html)
+![DIP14 package](https://toshiba.semicon-storage.com/shared/pkgimage/Logic_Package_Dim_DIP14.gif)
 
 
 * Pin 1: GATE 1, INPUT A

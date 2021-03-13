@@ -168,81 +168,22 @@ Solder to the motors as shown (wire closest to the edge at the bottom)
 ![45](http://iboibelings.nl/BattleBitsWorkshop/45.jpg)
 
 
-Connect the battery, **Make sure the switch is OFF** 
+<!-- Connect the battery, **Make sure the switch is OFF**  -->
+
+### Placing the logic gates
+
+* Ask Ibo or Jelle for 2 logic gates. 
 
 
-
-* Place the logic gates ( First turn off the PCB, switch to the left ) 
-    * Choose two (different) logic gates
-    * Use a flat surface to bend the legs of the logic gates in a 90 degree angle
-    * Carefully push the logic gate into the socket. Make sure all legs are in the correct holes!
-
-
+The pins of the logic gates are not at 90 degrees, so we have to bend them a little bit. 
 ![46](http://iboibelings.nl/BattleBitsWorkshop/46.jpg)
+
+Use a flat surface to bend the legs of the logic gates in a 90 degree angle
 ![47](http://iboibelings.nl/BattleBitsWorkshop/47.jpg)
 ![48](http://iboibelings.nl/BattleBitsWorkshop/48.jpg)
-![49](http://iboibelings.nl/BattleBitsWorkshop/49.jpg)
 
+Carefully push the logic gate into the socket. Make sure all legs are in the correct holes!
+![49](http://iboibelings.nl/BattleBitsWorkshop/49.jpg?v13-03-2021)
 
-
-
-
-***
-
-Pinout
- 
-***
-
-
-images:
-![1](http://iboibelings.nl/BattleBitsWorkshop/1.jpg)
-![2](http://iboibelings.nl/BattleBitsWorkshop/2.jpg)
-![3](http://iboibelings.nl/BattleBitsWorkshop/3.jpg)
-![4](http://iboibelings.nl/BattleBitsWorkshop/4.jpg)
-![5](http://iboibelings.nl/BattleBitsWorkshop/5.jpg)
-![6](http://iboibelings.nl/BattleBitsWorkshop/6.jpg)
-![7](http://iboibelings.nl/BattleBitsWorkshop/7.jpg)
-![8](http://iboibelings.nl/BattleBitsWorkshop/8.jpg)
-![9](http://iboibelings.nl/BattleBitsWorkshop/9.mp4)
-![10](http://iboibelings.nl/BattleBitsWorkshop/10.jpg)
-![11](http://iboibelings.nl/BattleBitsWorkshop/11.jpg)
-![12](http://iboibelings.nl/BattleBitsWorkshop/12.jpg)
-![13](http://iboibelings.nl/BattleBitsWorkshop/13.jpg)
-![14](http://iboibelings.nl/BattleBitsWorkshop/14.jpg)
-![15](http://iboibelings.nl/BattleBitsWorkshop/15.jpg)
-![16](http://iboibelings.nl/BattleBitsWorkshop/16.jpg)
-![17](http://iboibelings.nl/BattleBitsWorkshop/17.jpg)
-![18](http://iboibelings.nl/BattleBitsWorkshop/18.jpg)
-![19](http://iboibelings.nl/BattleBitsWorkshop/19.jpg)
-![20](http://iboibelings.nl/BattleBitsWorkshop/20.jpg)
-![21](http://iboibelings.nl/BattleBitsWorkshop/21.jpg)
-![22](http://iboibelings.nl/BattleBitsWorkshop/22.jpg)
-![23](http://iboibelings.nl/BattleBitsWorkshop/23.jpg)
-![24](http://iboibelings.nl/BattleBitsWorkshop/24.jpg)
-![25](http://iboibelings.nl/BattleBitsWorkshop/25.jpg)
-![26](http://iboibelings.nl/BattleBitsWorkshop/26.jpg)
-![27](http://iboibelings.nl/BattleBitsWorkshop/27.jpg)
-![28](http://iboibelings.nl/BattleBitsWorkshop/28.jpg)
-![29](http://iboibelings.nl/BattleBitsWorkshop/29.jpg)
-![30](http://iboibelings.nl/BattleBitsWorkshop/30.jpg)
-![31](http://iboibelings.nl/BattleBitsWorkshop/31.jpg)
-![32](http://iboibelings.nl/BattleBitsWorkshop/32.jpg)
-![33](http://iboibelings.nl/BattleBitsWorkshop/33.jpg)
-![34](http://iboibelings.nl/BattleBitsWorkshop/34.jpg)
-![35](http://iboibelings.nl/BattleBitsWorkshop/35.jpg)
-![36](http://iboibelings.nl/BattleBitsWorkshop/36.jpg)
-![37](http://iboibelings.nl/BattleBitsWorkshop/37.jpg)
-![38](http://iboibelings.nl/BattleBitsWorkshop/38.jpg)
-![39](http://iboibelings.nl/BattleBitsWorkshop/39.jpg)
-![40](http://iboibelings.nl/BattleBitsWorkshop/40.jpg)
-![41](http://iboibelings.nl/BattleBitsWorkshop/41.jpg)
-![42](http://iboibelings.nl/BattleBitsWorkshop/42.jpg)
-![43](http://iboibelings.nl/BattleBitsWorkshop/43.jpg)
-![44](http://iboibelings.nl/BattleBitsWorkshop/44.jpg)
-![45](http://iboibelings.nl/BattleBitsWorkshop/45.jpg)
-![46](http://iboibelings.nl/BattleBitsWorkshop/46.jpg)
-![47](http://iboibelings.nl/BattleBitsWorkshop/47.jpg)
-![48](http://iboibelings.nl/BattleBitsWorkshop/48.jpg)
-![49](http://iboibelings.nl/BattleBitsWorkshop/49.jpg)
 
 

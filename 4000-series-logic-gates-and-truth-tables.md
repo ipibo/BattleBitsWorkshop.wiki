@@ -15,9 +15,9 @@ All IC's have the same pinout:
 ![DIP14 package]( https://lh3.googleusercontent.com/proxy/c5y3xaztG3rYb1ig9CtMS64MhHUUZB4VeVcazLYYXUfod1sMZIOrD3TbAJzONwiHG1o6nru2wGdCsjzCKRDNARrxWdN8HwPg0H97QH5Z597Fk3KSugP4e0GHUkA2MMBM8c3g11TjTZLT6H1RWIXZnsJSb0GtEq7xQY-GwWk)
 
 
-Pin 1: GATE 1, INPUT A
-Pin 2: GATE 1, INPUT B
-Pin 3: GATE 1, OUTPUT
+* Pin 1: GATE 1, INPUT A
+* Pin 2: GATE 1, INPUT B
+* Pin 3: GATE 1, OUTPUT
 
 CD4070BE - XOR
 

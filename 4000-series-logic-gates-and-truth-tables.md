@@ -30,7 +30,7 @@ Exclusive-NOR gate
 
 OR gate
 
-[CD4071BE datasheet](https://www.ti.com/general/docs/suppproductinfo.tsp?distId=10&gotoUrl=http%3A%2F%2Fwww.ti.com%2Flit%2Fgpn%2Fcd4071b)
+[CD4071BE datasheet](https://www.ti.com/lit/ds/symlink/cd4071b.pdf?HQS=dis-dk-null-digikeymode-dsf-pf-null-wwe&ts=1615659379053)
 
 ### CD4001BE:
 

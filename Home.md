@@ -25,11 +25,11 @@
 
 **Tools Needed:**
 
-1. Solder iron
-1. Soldering tin
-1. Set of small screwdrivers
-1. Couple of pliers
-1. Stanley knife/utility knife
+* Solder iron
+* Soldering tin
+* Set of small screwdrivers
+* Couple of pliers
+* Stanley knife/utility knife
 
 ![2](http://iboibelings.nl/BattleBitsWorkshop/2.jpg)
 
@@ -48,15 +48,16 @@ Place the sockets as follow on the PCB. **Make sure the notch of the socket is f
 ![3](http://iboibelings.nl/BattleBitsWorkshop/3.jpg)
 
 Solder two diagonal pins of the sockets (E.G. pin 1 and 8)
-![4](http://iboibelings.nl/BattleBitsWorkshop/4.jpg)
+![4](http://iboibelings.nl/BattleBitsWorkshop/4.jpg?v13-11-2021)
 
 
-Check if the socket is laying flat on the PCB, so not like this:
 
 ![5](http://iboibelings.nl/BattleBitsWorkshop/5.jpg)
 
-Solder all other pins:
+Check if the socket is laying flat on the PCB, so not like this:
 ![6](http://iboibelings.nl/BattleBitsWorkshop/6.jpg)
+Solder all other pins:
+![7](http://iboibelings.nl/BattleBitsWorkshop/7.jpg)
 
 
 ### 13 headers

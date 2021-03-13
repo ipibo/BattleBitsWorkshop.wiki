@@ -21,7 +21,7 @@
 1. 2 x Wheels 
 1. 1 x Battle Bit PCB 
 
-![1](http://iboibelings.nl/BattleBitsWorkshop/1.jpg)
+![1](http://iboibelings.nl/BattleBitsWorkshop/1.jpg?V13-11-2021)
 
 **Tools Needed:**
 

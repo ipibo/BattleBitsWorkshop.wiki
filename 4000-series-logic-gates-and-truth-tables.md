@@ -2,6 +2,7 @@
 
 Although it is possible to make your own logic gates using basic components such as transistors and resistors it is usually easier and cheaper to uses dedicated IC's ([integrated circuit](https://en.wikipedia.org/wiki/Integrated_circuit)). A integrated circuit is a semiconductor that is designed to perform a very specific function, for example a 555 timer IC is designed to generate a very stable oscillating signal with the help of some basic passive components like resistors and capacitors. 
 
+During this workshop we will work with logic gate ic's. The logic gates we will use all belong to the same family: [the 4000 series](https://en.wikipedia.org/wiki/4000-series_integrated_circuits)
 For this workshop we have selected a variety of different logic gates. All logic gates belong to the same logic gate family (4000 series) and therefore are easily interchangeable. You can choose between the following logic gates:
 
 

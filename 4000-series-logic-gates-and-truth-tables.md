@@ -18,6 +18,19 @@ All IC's have the same pinout:
 * Pin 1: GATE 1, INPUT A
 * Pin 2: GATE 1, INPUT B
 * Pin 3: GATE 1, OUTPUT
+* Pin 4: GATE 2, OUTPUT
+* Pin 5: GATE 2, INPUT B
+* Pin 6: GATE 2, INPUT A
+* Pin 7: VSS (ground)
+
+* Pin 8: GATE 3, INPUT A
+* Pin 9: GATE 3, INPUT B
+* Pin 10: GATE 3, OUTPUT
+* Pin 11: GATE 4, OUTPUT
+* Pin 12: GATE 4, INPUT B
+* Pin 13: GATE 4, INPUT A
+* Pin 14: VDD (+6v)
+
 
 CD4070BE - XOR
 

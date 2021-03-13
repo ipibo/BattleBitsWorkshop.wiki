@@ -63,7 +63,7 @@ Solder all other pins:
 Place all 13 headers
 ![8](http://iboibelings.nl/BattleBitsWorkshop/8.jpg?v11-03-2021-3)
 
-Flip the PCB upside down help of something flat:
+Flip the PCB upside down
 
 Solder one pin per header
 ![10](http://iboibelings.nl/BattleBitsWorkshop/10.jpg)
@@ -89,7 +89,7 @@ LEDs have a polarity. Make sure that the anode (positive, longest pin) and the c
 
 ![15](http://iboibelings.nl/BattleBitsWorkshop/15.jpg)
 
-Bend the legs of the LEDs, 4 with the cathode on the right, and 4 with the anode on the left
+Bend the legs of the LEDs. Bend 4 LEDs with the cathode on the right, and bend 4 LEDs the other way around with the anode on the left
 ![17](http://iboibelings.nl/BattleBitsWorkshop/17.jpg)
 
 Place the LEDs on the PCB as shown on the picture. **Make sure the polarity is correct!** 
@@ -142,10 +142,10 @@ Push the wheels on to the motor shafts
 
 Push the 9v battery cable through the small hole. **Make sure the red and black wire are as shown on the picture** 
 ![34](http://iboibelings.nl/BattleBitsWorkshop/34.jpg)
-Bend battery cable as shown in picture below.
+Bend the battery cable as shown in picture below.
 ![35](http://iboibelings.nl/BattleBitsWorkshop/35.jpg)
 
-Cut cable so there is ~1cm left
+Cut the cable so there is ~1cm left
 ![36](http://iboibelings.nl/BattleBitsWorkshop/36.jpg)
 
 Strip the cables

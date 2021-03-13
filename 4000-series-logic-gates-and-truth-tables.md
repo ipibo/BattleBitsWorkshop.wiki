@@ -79,6 +79,7 @@ NAND gate
 ## CD4081BE
 
 AND gate
+
 ![](https://www.circuitstoday.com/wp-content/uploads/2010/04/2-Input-AND-Gate-Truth-Table.jpg)
 
 [CD4081BE Datasheet](https://www.ti.com/lit/ds/symlink/cd4073b.pdf?HQS=dis-dk-null-digikeymode-dsf-pf-null-wwe&ts=1615659548499)

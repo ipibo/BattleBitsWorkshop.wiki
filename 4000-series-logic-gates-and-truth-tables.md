@@ -14,5 +14,12 @@ CD4011BE - NAND
 CD4081BE - AND 
 
 
-### CD4070BE
-[Datasheet](https://www.ti.com/lit/ds/symlink/cd4070b.pdf?HQS=dis-dk-null-digikeymode-dsf-pf-null-wwe&ts=1615659046184)
+### CD4070BE:
+
+Exclusive-OR gate
+[CD4070BE Datasheet](https://www.ti.com/lit/ds/symlink/cd4070b.pdf?HQS=dis-dk-null-digikeymode-dsf-pf-null-wwe&ts=1615659046184)
+
+### CD4077BE:
+
+Exclusive-NOR gate
+[CD4077BE Datasheet](https://www.ti.com/lit/ds/symlink/cd4070b.pdf?HQS=dis-dk-null-digikeymode-dsf-pf-null-wwe&ts=1615659046184)

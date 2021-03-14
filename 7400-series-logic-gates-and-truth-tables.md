@@ -9,9 +9,8 @@ During this workshop we will work with logic gate ic's. The logic gates we will 
 * 3 channel 3 input gates
 * 2 channel 4 input gates
 
-During this workshop we will be working with the 6 channel not gates and the 4 channel 2 input variants. Meaning that every IC holds 4 logic gates, each with 2 inputs and one output.
+During this workshop we will be working with the 6 channel not gates and the 4 channel 2 input variants. Meaning that every IC (**except for the 6 channel not gate**) holds 4 logic gates, each with 2 inputs and one output.
 
-All IC's except for the NOT-gates have the same pinout:
 
 ## 4 channel 2 input gates pinout!
 

@@ -27,7 +27,7 @@
 
 * Solder iron
 * Soldering tin
-* Set of small screwdrivers
+* Set of small screwdrivers or a small bit-set
 * Couple of pliers
 * Stanley knife/utility knife
 

@@ -36,7 +36,7 @@ All IC's except for the NOT-gates have the same pinout:
 
 
 
-## 6 channel NOT-gates pinout
+## 6 channel NOT-gates pinout!
 
 ![DIP14 package](https://toshiba.semicon-storage.com/shared/pkgimage/Logic_Package_Dim_DIP14.gif)
 

@@ -99,7 +99,7 @@ AND gate
 
 NOT gate (inverter)
 
-![](https://www.circuitstoday.com/wp-content/uploads/2010/04/2-Input-AND-Gate-Truth-Table.jpg)
+![](https://www.circuitstoday.com/wp-content/uploads/2010/04/NOT-Gate-Truth-Table.jpg)
 
 [SN74HCT04N Datasheet](https://www.ti.com/lit/ds/scls042d/scls042d.pdf)
 

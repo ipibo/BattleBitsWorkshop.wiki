@@ -21,17 +21,17 @@ All IC's except for the NOT-gates have the same pinout:
 * Pin 1: GATE 1, INPUT X
 * Pin 2: GATE 1, INPUT Y
 * Pin 3: GATE 1, OUTPUT Z
-* Pin 4: GATE 2, OUTPUT Z
+* Pin 4: GATE 2, INPUT X
 * Pin 5: GATE 2, INPUT Y
-* Pin 6: GATE 2, INPUT X
+* Pin 6: GATE 2, OUTPUT Z
 * Pin 7: VSS (ground)
 
 * Pin 8: GATE 3, INPUT X
 * Pin 9: GATE 3, INPUT Y
 * Pin 10: GATE 3, OUTPUT Z
-* Pin 11: GATE 4, OUTPUT Z
+* Pin 11: GATE 4, INPUT X
 * Pin 12: GATE 4, INPUT Y
-* Pin 13: GATE 4, INPUT X
+* Pin 13: GATE 4, OUTPUT Z
 * Pin 14: VDD (+6v)
 
 
@@ -63,51 +63,43 @@ All IC's except for the NOT-gates have the same pinout:
 
 # **You can choose between the following IC's:**
 
-## CD4070BE:
-
-Exclusive-OR gate
-
-![](https://www.circuitstoday.com/wp-content/uploads/2010/04/X-OR-Gate-Truth-Table.jpg)
-
-[CD4070BE Datasheet](https://www.ti.com/lit/ds/symlink/cd4070b.pdf?HQS=dis-dk-null-digikeymode-dsf-pf-null-wwe&ts=1615659046184)
-
-## CD4077BE:
-
-Exclusive-NOR gate
-
-![](https://www.circuitstoday.com/wp-content/uploads/2010/04/X-NOR-Gate-Truth-Table.jpg)
-
-[CD4077BE Datasheet](https://www.ti.com/lit/ds/symlink/cd4070b.pdf?HQS=dis-dk-null-digikeymode-dsf-pf-null-wwe&ts=1615659046184)
-
-## CD4071BE:
+## SN74HCT08N:
 
 OR gate
 
 ![](https://www.circuitstoday.com/wp-content/uploads/2010/04/2-Input-OR-Gate-Truth-Table.jpg)
 
-[CD4071BE datasheet](https://www.ti.com/lit/ds/symlink/cd4071b.pdf?HQS=dis-dk-null-digikeymode-dsf-pf-null-wwe&ts=1615659379053)
+[SN74HCT08N datasheet](https://www.ti.com/lit/ds/scls064e/scls064e.pdf)
 
-## CD4001BE:
+## SN74HCT02N:
 
 NOR gate
 
 ![](https://www.circuitstoday.com/wp-content/uploads/2010/04/2-Input-NOR-Gate-Truth-Table.jpg)
 
-[CD4001BE Datasheet](https://www.ti.com/lit/ds/symlink/cd4001b.pdf?HQS=dis-dk-null-digikeymode-dsf-pf-null-wwe&ts=1615659447169)
+[SN74HCT02N Datasheet](https://www.ti.com/lit/ds/symlink/sn74hct02.pdf?HQS=dis-dk-null-digikeymode-dsf-pf-null-wwe&ts=1615716208545)
 
-## CD4011BE
+## SN74HCT00N
 
 NAND gate
 
 ![](https://www.circuitstoday.com/wp-content/uploads/2010/04/2-Input-NAND-Gate-Truth-Table.jpg)
 
-[CD4011BE Datasheet](https://www.ti.com/lit/ds/symlink/cd4011b.pdf?HQS=dis-dk-null-digikeymode-dsf-pf-null-wwe&ts=1615659503653)
+[SN74HCT00N Datasheet](https://www.ti.com/lit/ds/symlink/sn74hct00.pdf?HQS=dis-dk-null-digikeymode-dsf-pf-null-wwe&ts=1615716252287)
 
-## CD4081BE
+## SN74HCT08N
 
 AND gate
 
 ![](https://www.circuitstoday.com/wp-content/uploads/2010/04/2-Input-AND-Gate-Truth-Table.jpg)
 
-[CD4081BE Datasheet](https://www.ti.com/lit/ds/symlink/cd4073b.pdf?HQS=dis-dk-null-digikeymode-dsf-pf-null-wwe&ts=1615659548499)
+[SN74HCT08N Datasheet](https://www.ti.com/lit/ds/scls063d/scls063d.pdf)
+
+## SN74HCT04N
+
+NOT gate (inverter)
+
+![](https://www.circuitstoday.com/wp-content/uploads/2010/04/2-Input-AND-Gate-Truth-Table.jpg)
+
+[SN74HCT04N Datasheet](https://www.ti.com/lit/ds/scls042d/scls042d.pdf)
 

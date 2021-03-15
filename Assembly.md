@@ -9,7 +9,7 @@
 1. [ 2 x Yellow Gear Motors](https://media.digikey.com/pdf/Data%20Sheets/Seeed%20Technology/114090050_Web.pdf)
 1. 1 x Wheel base 
 1. 2 x Dip-14 socket
-1. 8 x 5mm warm white LED and 2 x 5mm IR Led **(NOT IN THE PICTURE!)**
+1. 8 x 5mm warm white LED and 2 x 5mm IR Led **(not in the picture!)**
 1. 1 x 9v battery connector
 1. 1 x On/Off switch
 1. 4 x m3 30 mm bolts

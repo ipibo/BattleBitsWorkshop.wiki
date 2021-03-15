@@ -12,7 +12,7 @@ During this workshop we will work with logic gate ic's. The logic gates we will 
 During this workshop we will be working with the 6 channel not gates and the 4 channel 2 input variants. Meaning that every IC (**except for the 6 channel not gate**) holds 4 logic gates, each with 2 inputs and one output.
 
 
-## 4 channel 2 input gates pinout!
+## 4 channel 2 input gates pinout **ATTENTION!!! THE NOR GATE HAS A DIFFERENT PINOUT!!**!
 
 ![DIP14 package](https://toshiba.semicon-storage.com/shared/pkgimage/Logic_Package_Dim_DIP14.gif)
 
@@ -32,6 +32,29 @@ During this workshop we will be working with the 6 channel not gates and the 4 c
 * Pin 12: GATE 4, INPUT Y
 * Pin 13: GATE 4, OUTPUT Z
 * Pin 14: VDD (+6v)
+
+
+## NOR GATE PINOUT!!!
+
+![DIP14 package](https://toshiba.semicon-storage.com/shared/pkgimage/Logic_Package_Dim_DIP14.gif)
+
+
+* Pin 1: GATE 1, OUTPUT Z
+* Pin 2: GATE 1, INPUT X
+* Pin 3: GATE 1, INPUT Y
+* Pin 4: GATE 2, OUTPUT Z
+* Pin 5: GATE 2, INPUT X
+* Pin 6: GATE 2, INPUT Y
+* Pin 7: VSS (ground)
+
+* Pin 8: GATE 3, OUTPUT Z
+* Pin 9: GATE 3, INPUT X
+* Pin 10: GATE 3, INPUT Y
+* Pin 11: GATE 4, OUTPUT Z
+* Pin 12: GATE 4, INPUT X
+* Pin 13: GATE 4, INPUT Y
+* Pin 14: VDD (+6v)
+
 
 
 

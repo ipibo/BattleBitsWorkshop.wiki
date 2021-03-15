@@ -102,9 +102,10 @@ Solder 1 pin
 * Solder the rest of the pins
 * Trim the legs of the soldered LEDs
 
-![20](http://iboibelings.nl/BattleBitsWorkshop/20.jpg)#
+![20](http://iboibelings.nl/BattleBitsWorkshop/20.jpg)
 
-**The last step is to solder the two IR tracking LEDs. Unfortunately there aren't any pictures of this step. On the outer perimeter of the PCB look for "IR Tracking led. Just above or below that text there are two holes and one small black resistor with the numbers 2200 ([220 ohm](https://www.instructables.com/Reading-Surface-Mount-Resistor-codes/)). Place the IR Led with the cathote (shortest leg) towards the resistor. Make sure the LED is flat on the pcb and solder in place.**
+**The last step is to solder the two IR tracking LEDs. Unfortunately there aren't any pictures of this step. 
+On the outer perimeter of the PCB look for "IR Tracking led. Just above or below that text there are two holes and one small black resistor with the numbers 2200 ([220 ohm](https://www.instructables.com/Reading-Surface-Mount-Resistor-codes/)). Place the IR Led with the cathote (shortest leg) towards the resistor. Make sure the LED is flat on the pcb and solder in place.**
 
 
 ### Soldering the Light Dependant Resistors (LDRs / Photoresistor)

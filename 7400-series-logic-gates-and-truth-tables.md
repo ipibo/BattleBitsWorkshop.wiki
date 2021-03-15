@@ -62,7 +62,7 @@ During this workshop we will be working with the 6 channel not gates and the 4 c
 
 # **You can choose between the following IC's:**
 
-## SN74HCT08N:
+## SN74HCT32N:
 
 OR gate
 

@@ -10,6 +10,7 @@
 1. 1 x Wheel base 
 1. 2 x Dip-14 socket
 1. 8 x 5mm warm white LED 
+1. 2 x 5mm IR LED (**not on the picture**)
 1. 1 x 9v battery connector
 1. 1 x On/Off switch
 1. 4 x m3 30 mm bolts
@@ -102,7 +103,10 @@ Solder 1 pin
 * Solder the rest of the pins
 * Trim the legs of the soldered LEDs
 
-![20](http://iboibelings.nl/BattleBitsWorkshop/20.jpg)
+![20](http://iboibelings.nl/BattleBitsWorkshop/20.jpg)#
+
+**The last step is to solder the two IR tracking LEDs. Unfortunately there aren't any pictures of this step. On the outer perimeter of the PCB look for "IR Tracking led. Just above or below that text there are two holes and one small black resistor with the numbers 2200 ([220 ohm](https://www.instructables.com/Reading-Surface-Mount-Resistor-codes/)). Place the IR Led with the cathote (shortest leg) towards the resistor. Make sure the LED is flat on the pcb and solder in place.**
+
 
 ### Soldering the Light Dependant Resistors (LDRs / Photoresistor)
 

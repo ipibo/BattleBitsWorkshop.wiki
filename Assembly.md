@@ -104,6 +104,14 @@ Solder 1 pin
 
 ![20](http://iboibelings.nl/BattleBitsWorkshop/20.jpg)
 
+before the next step you have to put a shrinking tube around the IR tracking LED. 
+![51](http://iboibelings.nl/BattleBitsWorkshop/51.jpg)
+Shrink the tube with some heat of your soldering irong
+![52](http://iboibelings.nl/BattleBitsWorkshop/52.jpg)
+Cut it to length of the IR LED 
+![53](http://iboibelings.nl/BattleBitsWorkshop/53.jpg)
+
+
 **The last step is to solder the two IR tracking LEDs. Unfortunately there aren't any pictures of this step. 
 On the outer perimeter of the PCB look for "IR Tracking led. Just above or below that text there are two holes and one small black resistor with the numbers 2200 ([220 ohm](https://www.instructables.com/Reading-Surface-Mount-Resistor-codes/)). Place the IR Led with the cathote (shortest leg) towards the resistor. Make sure the LED is flat on the pcb and solder in place.**
 
